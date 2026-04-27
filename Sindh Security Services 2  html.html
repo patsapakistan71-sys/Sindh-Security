@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Sindh Security — Premium Security Services in Sindh, Pakistan</title>
+    <meta name="description" content="Sindh Security provides professional security services in Sindh, Pakistan including trained security guards, VIP escorts, bouncers, CCTV installation & repair, and alarm systems. Available 24/7 across 22 cities.">
+    <meta name="keywords" content="sindh security, security services pakistan, security guards karachi, cctv installation sindh, vip escort pakistan, bouncer hire, alarm system installation, private security, security company karachi, surveillance services">
+    <meta name="author" content="Sindh Security">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sindh Security — Premium Security Services">
+    <meta property="og:description" content="Professional guards, VIP escorts, bouncers, CCTV & alarm systems across 22 cities in Sindh, Pakistan. 24/7 available.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/svg+xml" href="image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 8L14 24v20c0 22 15.5 42 36 48 20.5-6 36-26 36-48V24L50 8z' fill='%23c9a84c'/%3E%3Cpath d='M38 52l8 8 16-18' stroke='%230b1120' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        html{scroll-behavior:smooth}
+        body{font-family:'Inter',system-ui,-apple-system,sans-serif;background:#f8fafc;color:#1e293b;overflow-x:hidden}
+        ::-webkit-scrollbar{width:6px}
+        ::-webkit-scrollbar-track{background:#f1f5f9}
+        ::-webkit-scrollbar-thumb{background:#c9a84c;border-radius:9px}
+        *:focus-visible{outline:3px solid #c9a84c;outline-offset:2px;border-radius:4px}
+        @media(prefers-reduced-motion:reduce){*{animation-duration:0s!important;transition-duration:0s!important}}
+
+        /* ===== NAVBAR ===== */
+        .topbar{background:#0b1120;border-bottom:1px solid rgba(201,168,76,0.15)}
+        .topbar a{color:#94a3b8;transition:color .2s}
+        .topbar a:hover{color:#e2c676}
+        .navbar{background:rgba(11,17,32,0.95);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,0.05);transition:all .35s}
+        .navbar.scrolled{box-shadow:0 8px 30px rgba(0,0,0,0.4)}
+        .nav-link{color:rgba(255,255,255,0.7);font-size:0.88rem;font-weight:500;transition:color .2s;padding:4px 0}
+        .nav-link:hover,.nav-link.active{color:#e2c676}
+        .btn-gold{background:linear-gradient(135deg,#c9a84c,#e2c676);color:#0b1120;font-weight:700;padding:12px 28px;border-radius:50px;border:none;cursor:pointer;font-size:0.82rem;letter-spacing:0.5px;text-transform:uppercase;transition:all .3s;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+        .btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(201,168,76,0.35)}
+        .btn-glass{background:rgba(255,255,255,0.08);color:#e2c676;font-weight:600;padding:12px 28px;border-radius:50px;border:1px solid rgba(201,168,76,0.3);cursor:pointer;font-size:0.82rem;transition:all .3s;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+        .btn-glass:hover{background:rgba(201,168,76,0.15);border-color:#c9a84c}
+
+        /* ===== HERO ===== */
+        .hero{background:linear-gradient(160deg,#060b18 0%,#0b1120 40%,#0f172a 100%);position:relative;overflow:hidden;min-height:100vh;display:flex;align-items:center}
+        .hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 600px 400px at 70% 30%,rgba(201,168,76,0.08),transparent)}
+        .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.2);color:#e2c676;padding:8px 18px;border-radius:50px;font-size:0.78rem;font-weight:600}
+        .hero-dot{width:7px;height:7px;background:#10b981;border-radius:50%;animation:pulse-dot 2s infinite}
+        @keyframes pulse-dot{0%,100%{box-shadow:0 0 0 0 rgba(16,185,129,0.5)}50%{box-shadow:0 0 0 8px rgba(16,185,129,0)}}
+        .hero-title{font-size:clamp(2.2rem,5.5vw,4.2rem);font-weight:800;color:#fff;line-height:1.12;letter-spacing:-0.5px}
+        .hero-title span{color:#c9a84c;position:relative}
+        .hero-desc{color:#94a3b8;font-size:1.08rem;line-height:1.75;max-width:540px}
+        .stat-val{font-size:2.6rem;font-weight:800;background:linear-gradient(135deg,#c9a84c,#e2c676);-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1.2}
+        .stat-label{color:#64748b;font-size:0.82rem;font-weight:500;margin-top:4px}
+        .float-shape{animation:floaty 7s ease-in-out infinite}
+        @keyframes floaty{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-20px) rotate(3deg)}}
+
+        /* ===== SECTIONS ===== */
+        .sec-label{display:inline-flex;align-items:center;gap:8px;color:#c9a84c;font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;margin-bottom:12px}
+        .sec-label::before,.sec-label::after{content:'';width:24px;height:1px;background:#c9a84c}
+        .sec-title{font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:800;color:#1e293b;line-height:1.15;margin-bottom:16px}
+        .sec-desc{color:#64748b;font-size:1.05rem;max-width:560px;margin:0 auto 52px;line-height:1.7}
+        .sec-dark .sec-title{color:#fff}
+        .sec-dark .sec-desc{color:#94a3b8}
+
+        /* ===== CARDS ===== */
+        .svc-card{background:#fff;border-radius:24px;padding:36px 32px;border:1px solid #e2e8f0;transition:all .4s;position:relative;overflow:hidden;cursor:pointer}
+        .svc-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,0.1);border-color:#c9a84c}
+        .svc-icon{width:64px;height:64px;border-radius:18px;display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+        .svc-title{font-size:1.2rem;font-weight:700;color:#1e293b;margin-bottom:10px}
+        .svc-desc{color:#64748b;font-size:0.9rem;line-height:1.7;margin-bottom:18px}
+        .svc-features{list-style:none;padding:0;margin-bottom:22px}
+        .svc-features li{display:flex;align-items:center;gap:8px;font-size:0.85rem;color:#475569;padding:5px 0}
+        .svc-price .amount{font-size:1.5rem;font-weight:800;color:#1e293b}
+        .svc-price .period{color:#64748b;font-size:0.85rem}
+        .svc-daily{display:inline-block;background:linear-gradient(135deg,#f97316,#ef4444);color:#fff;padding:4px 12px;border-radius:20px;font-size:0.72rem;font-weight:700}
+
+        .price-card{background:#fff;border-radius:28px;padding:40px 36px;border:2px solid #e2e8f0;transition:all .4s}
+        .price-card:hover{transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,0,0,0.1)}
+        .price-card.popular{background:linear-gradient(180deg,#0b1120,#0f172a);border-color:#c9a84c;color:#fff;transform:scale(1.04)}
+        .price-card.popular:hover{transform:scale(1.04) translateY(-6px)}
+        .price-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,#c9a84c,#e2c676);color:#0b1120;font-size:0.72rem;font-weight:700;padding:6px 20px;border-radius:20px;text-transform:uppercase}
+        .price-amount{font-size:2.8rem;font-weight:800;line-height:1}
+        .price-features{list-style:none;padding:0;margin:28px 0}
+        .price-features li{display:flex;align-items:center;gap:10px;font-size:0.9rem;padding:8px 0;border-bottom:1px solid rgba(128,128,128,0.1)}
+
+        .pay-card{background:#fff;border-radius:20px;padding:32px 28px;border:1px solid #e2e8f0;transition:all .4s}
+        .pay-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,0.08);border-color:#c9a84c}
+        .pay-icon{width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+        .pay-detail{background:#f8fafc;border-radius:12px;padding:14px 16px;margin-top:12px}
+
+        .cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+        .cal-day-h{text-align:center;font-size:0.72rem;font-weight:700;color:#94a3b8;padding:8px 0;text-transform:uppercase}
+        .cal-day{text-align:center;padding:10px 6px;border-radius:12px;cursor:pointer;font-size:0.88rem;font-weight:500;color:#334155;transition:all .2s}
+        .cal-day:hover:not(.disabled):not(.empty){background:rgba(201,168,76,0.1);color:#c9a84c}
+        .cal-day.today{background:#c9a84c;color:#fff;font-weight:700}
+        .cal-day.selected{background:#0b1120;color:#fff;font-weight:700}
+        .cal-day.disabled{color:#cbd5e1;cursor:default;pointer-events:none}
+        .cal-day.empty{pointer-events:none}
+        .time-slots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+        .time-slot{padding:11px 8px;text-align:center;border-radius:12px;border:1px solid #e2e8f0;cursor:pointer;font-size:0.82rem;font-weight:500;transition:all .2s}
+        .time-slot:hover{border-color:#c9a84c;background:rgba(201,168,76,0.05)}
+        .time-slot.active{background:#0b1120;color:#fff;border-color:#0b1120}
+
+        .billing-toggle{display:flex;align-items:center;gap:14px;justify-content:center}
+        .toggle-track{width:52px;height:28px;border-radius:50px;background:#cbd5e1;cursor:pointer;position:relative;transition:background .3s}
+        .toggle-track.active{background:#c9a84c}
+        .toggle-thumb{width:22px;height:22px;background:#fff;border-radius:50%;position:absolute;top:3px;left:3px;transition:transform .3s;box-shadow:0 2px 6px rgba(0,0,0,0.15)}
+        .toggle-track.active .toggle-thumb{transform:translateX(24px)}
+
+        /* ===== CHAT ===== */
+        .chat-box{position:fixed;bottom:96px;right:24px;width:380px;max-height:520px;background:#fff;border-radius:24px;box-shadow:0 16px 48px rgba(0,0,0,0.2);overflow:hidden;z-index:900;transform:translateY(16px) scale(0.96);opacity:0;pointer-events:none;transition:all .3s}
+        .chat-box.show{transform:translateY(0) scale(1);opacity:1;pointer-events:all}
+        .chat-head{background:linear-gradient(135deg,#0b1120,#0f172a);color:#fff;padding:20px 22px;display:flex;align-items:center;justify-content:space-between}
+        .chat-body{height:340px;overflow-y:auto;padding:16px;background:#f8fafc}
+        .chat-bubble{max-width:82%;padding:10px 16px;border-radius:16px;margin-bottom:10px;font-size:0.85rem;line-height:1.55}
+        .chat-bubble.bot{background:#fff;border:1px solid #e2e8f0;border-bottom-left-radius:4px;color:#334155}
+        .chat-bubble.user{background:#0b1120;color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+        .chat-options{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+        .chat-opt{background:#f8fafc;border:1px solid #e2e8f0;color:#334155;padding:6px 14px;border-radius:20px;font-size:0.78rem;cursor:pointer;transition:all .2s;font-weight:500}
+        .chat-opt:hover{background:#c9a84c;color:#fff;border-color:#c9a84c}
+        .chat-foot{padding:12px;border-top:1px solid #e2e8f0;display:flex;gap:8px;background:#fff}
+        .chat-input{flex:1;border:1px solid #e2e8f0;border-radius:25px;padding:10px 18px;font-size:0.85rem;outline:none;font-family:inherit}
+        .chat-input:focus{border-color:#c9a84c}
+        .chat-send{width:42px;height:42px;border-radius:50%;background:#0b1120;color:#c9a84c;display:flex;align-items:center;justify-content:center;cursor:pointer;border:none;transition:all .2s}
+        .chat-send:hover{background:#c9a84c;color:#0b1120}
+        .chat-fab{position:fixed;bottom:96px;right:24px;width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#0b1120,#0f172a);color:#c9a84c;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:899;box-shadow:0 8px 24px rgba(11,17,32,0.35);transition:all .3s;border:none}
+        .chat-fab:hover{transform:scale(1.08)}
+        .chat-fab.hide{opacity:0;pointer-events:none;transform:scale(0.5)}
+
+        .wa-btn{position:fixed;bottom:24px;left:24px;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;z-index:900;box-shadow:0 8px 24px rgba(37,211,102,0.4);transition:all .3s;animation:wa-pulse 2s infinite}
+        .wa-btn:hover{transform:scale(1.1)}
+        @keyframes wa-pulse{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,0.5)}50%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
+
+        .modal-bg{position:fixed;inset:0;background:rgba(0,0,0,0.65);backdrop-filter:blur(6px);z-index:1000;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
+        .modal-bg.show{opacity:1;pointer-events:all}
+        .modal-box{background:#fff;border-radius:24px;max-width:620px;width:94%;max-height:92vh;overflow-y:auto;transform:translateY(30px) scale(0.96);transition:transform .4s}
+        .modal-bg.show .modal-box{transform:translateY(0) scale(1)}
+        .modal-head{background:linear-gradient(135deg,#0b1120,#0f172a);color:#fff;padding:28px 32px;position:relative}
+        .modal-close{position:absolute;top:20px;right:20px;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,0.1);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;border:none;transition:all .2s}
+        .modal-close:hover{background:rgba(255,255,255,0.2)}
+        .modal-body{padding:32px}
+
+        .admin-wrap{position:fixed;inset:0;z-index:2000;display:none;background:#f1f5f9}
+        .admin-wrap.show{display:flex}
+        .admin-side{width:260px;background:#0b1120;color:#fff;display:flex;flex-direction:column;flex-shrink:0}
+        .admin-main{flex:1;overflow-y:auto;height:100vh}
+        .admin-nav{display:flex;flex-direction:column;padding:20px 0}
+        .admin-nav-item{display:flex;align-items:center;gap:12px;padding:12px 24px;color:#94a3b8;cursor:pointer;font-size:0.88rem;font-weight:500;transition:all .2s}
+        .admin-nav-item:hover,.admin-nav-item.active{color:#fff;background:rgba(255,255,255,0.06);border-right:3px solid #c9a84c}
+        .adm-stat{background:#fff;border-radius:16px;padding:24px;border:1px solid #e2e8f0}
+        .adm-table{width:100%;border-collapse:collapse}
+        .adm-table th{background:#0b1120;color:#fff;padding:14px 16px;text-align:left;font-size:0.8rem;font-weight:600;text-transform:uppercase;letter-spacing:0.5px}
+        .adm-table th:first-child{border-radius:12px 0 0 0}
+        .adm-table th:last-child{border-radius:0 12px 0 0}
+        .adm-table td{padding:13px 16px;border-bottom:1px solid #e2e8f0;font-size:0.86rem}
+        .adm-table tr:hover td{background:rgba(201,168,76,0.05)}
+        .badge{padding:4px 12px;border-radius:20px;font-size:0.72rem;font-weight:600}
+        .badge-pending{background:#fef3c7;color:#92400e}
+        .badge-confirmed{background:#d1fae5;color:#065f46}
+        .badge-completed{background:#dbeafe;color:#1e40af}
+        .badge-cancelled{background:#fee2e2;color:#991b1b}
+
+        .scroll-top{position:fixed;bottom:30px;right:30px;width:48px;height:48px;border-radius:50%;background:#c9a84c;color:#0b1120;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:100;opacity:0;transform:translateY(16px);transition:all .3s;border:none;font-size:1.1rem}
+        .scroll-top.show{opacity:1;transform:translateY(0)}
+        .scroll-top:hover{box-shadow:0 8px 24px rgba(201,168,76,0.4)}
+
+        .notif{position:fixed;top:24px;right:24px;padding:16px 24px;border-radius:14px;z-index:3000;transform:translateX(140%);transition:transform .4s;display:flex;align-items:center;gap:10px;font-size:0.88rem;font-weight:600;color:#fff;box-shadow:0 10px 30px rgba(0,0,0,0.2)}
+        .notif.show{transform:translateX(0)}
+        .notif-success{background:linear-gradient(135deg,#10b981,#059669)}
+        .notif-error{background:linear-gradient(135deg,#ef4444,#dc2626)}
+        .notif-info{background:linear-gradient(135deg,#0b1120,#0f172a)}
+
+        .input-field{border:2px solid #e2e8f0;border-radius:14px;padding:14px 16px;font-size:0.92rem;width:100%;font-family:inherit;transition:all .25s;background:#fff;outline:none}
+        .input-field:focus{border-color:#c9a84c;box-shadow:0 0 0 3px rgba(201,168,76,0.15)}
+        .select-field{border:2px solid #e2e8f0;border-radius:14px;padding:14px 16px;font-size:0.92rem;width:100%;font-family:inherit;background:#fff;outline:none;appearance:none;cursor:pointer}
+        .select-field:focus{border-color:#c9a84c;box-shadow:0 0 0 3px rgba(201,168,76,0.15)}
+        .textarea-field{border:2px solid #e2e8f0;border-radius:14px;padding:14px 16px;font-size:0.92rem;width:100%;font-family:inherit;resize:vertical;min-height:100px;outline:none;transition:all .25s}
+        .textarea-field:focus{border-color:#c9a84c;box-shadow:0 0 0 3px rgba(201,168,76,0.15)}
+
+        .tracker-card{background:#fff;border-radius:16px;padding:24px;border:1px solid #e2e8f0;margin-bottom:16px}
+        .tracker-step{display:flex;align-items:flex-start;gap:12px;padding:8px 0}
+        .tracker-dot{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:0.75rem;font-weight:700}
+        .tracker-dot.active{background:#c9a84c;color:#fff}
+        .tracker-dot.done{background:#10b981;color:#fff}
+        .tracker-dot.wait{background:#e2e8f0;color:#64748b}
+
+        .fade-up{opacity:0;transform:translateY(30px);transition:all .6s cubic-bezier(.4,0,.2,1)}
+        .fade-up.vis{opacity:1;transform:translateY(0)}
+
+        .mob-menu{position:fixed;inset:0;background:#0b1120;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:translateX(100%);transition:transform .4s}
+        .mob-menu.show{transform:translateX(0)}
+        .mob-menu a{color:#fff;font-size:1.6rem;font-weight:700;padding:12px 0;display:block;transition:color .2s}
+        .mob-menu a:hover{color:#c9a84c}
+        .mob-close{position:absolute;top:20px;right:20px;color:#fff;cursor:pointer;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:50%;background:rgba(255,255,255,0.1)}
+
+        @media(max-width:768px){
+            .stat-val{font-size:2rem}
+            .hero-title{font-size:2.2rem}
+            .svc-card{padding:28px 22px}
+            .price-card.popular{transform:none}
+            .price-card.popular:hover{transform:translateY(-6px)}
+            .chat-box{width:calc(100vw - 24px);right:12px;bottom:88px;max-height:65vh}
+            .chat-fab{bottom:88px;right:12px}
+            .wa-btn{bottom:16px;left:16px;width:52px;height:52px}
+            .admin-side{position:absolute;left:-260px;z-index:10;transition:left .3s;width:260px;height:100vh}
+            .admin-side.open{left:0}
+        }
+        @media print{.navbar,.topbar,.chat-fab,.chat-box,.wa-btn,.scroll-top,.admin-wrap,.modal-bg{display:none!important}}
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar fixed top-0 left-0 right-0 z-50" id="mainNav">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between py-3">
+            <a href="#home" class="flex items-center gap-3">
+                <svg width="44" height="44" viewBox="0 0 100 100"><defs><linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#d4a843"/><stop offset="50%" stop-color="#e8c96a"/><stop offset="100%" stop-color="#c9a84c"/></linearGradient></defs><path d="M50 8L14 24v20c0 22 15.5 42 36 48 20.5-6 36-26 36-48V24L50 8z" fill="url(#lg1)" opacity="0.95"/><path d="M38 52l8 8 16-18" stroke="#0b1120" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <div><div class="flex items-baseline"><span style="color:#fff;font-weight:800;font-size:1.1rem;letter-spacing:0.5px">SINDH</span><span style="color:#c9a84c;font-weight:800;font-size:1.1rem;letter-spacing:0.5px;margin-left:6px">SECURITY</span></div></div>
+            </a>
+            <div class="hidden lg:flex items-center gap-6">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#payment" class="nav-link">Payment</a>
+                <a href="#booking" class="nav-link">Booking</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <button onclick="openBook()" class="btn-gold hidden sm:inline-flex">Book Now</button>
+                <button onclick="openAdmin()" class="btn-glass hidden sm:inline-flex text-xs py-2.5 px-4">Admin</button>
+                <button onclick="toggleMob()" class="lg:hidden text-white p-2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+    <button onclick="toggleMob()" class="mob-close"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <a href="#home" onclick="toggleMob()">Home</a>
+    <a href="#services" onclick="toggleMob()">Services</a>
+    <a href="#pricing" onclick="toggleMob()">Pricing</a>
+    <a href="#payment" onclick="toggleMob()">Payment</a>
+    <a href="#booking" onclick="toggleMob()">Booking</a>
+    <a href="#about" onclick="toggleMob()">About</a>
+    <a href="#contact" onclick="toggleMob()">Contact</a>
+    <div class="flex gap-3 mt-6">
+        <button onclick="openBook();toggleMob()" class="btn-gold">Book Now</button>
+        <button onclick="openAdmin();toggleMob()" class="btn-glass">Admin</button>
+    </div>
+</div>
+
+<!-- HERO -->
+<section id="home" class="hero pt-24 pb-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <div class="hero-badge mb-8"><div class="hero-dot"></div>Available 24/7 — All Sindh</div>
+                <h1 class="hero-title mb-6">Your Complete<br><span>Security</span><br>Solutions Provider</h1>
+                <p class="hero-desc mb-10">Trusted guards, VIP escorts, bouncers, CCTV installation & repair, alarm systems — protecting 5000+ clients across 22 cities in Sindh, Pakistan.</p>
+                <div class="flex gap-4 mb-12 flex-wrap">
+                    <button onclick="openBook()" class="btn-gold">Get Free Quote</button>
+                    <a href="#services" class="btn-glass">Explore Services</a>
+                </div>
+                <div class="flex items-center gap-10">
+                    <div><div class="stat-val">5K+</div><div class="stat-label">Happy Clients</div></div>
+                    <div class="w-px h-12" style="background:rgba(255,255,255,0.1)"></div>
+                    <div><div class="stat-val">500+</div><div class="stat-label">Trained Guards</div></div>
+                    <div class="w-px h-12" style="background:rgba(255,255,255,0.1)"></div>
+                    <div><div class="stat-val">10+</div><div class="stat-label">Years Exp.</div></div>
+                </div>
+            </div>
+            <div class="hidden lg:flex justify-center">
+                <div class="float-shape">
+                    <svg viewBox="0 0 460 460" width="420" height="420"><defs><linearGradient id="hsg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#d4a843" stop-opacity="0.9"/><stop offset="100%" stop-color="#e8c96a" stop-opacity="0.6"/></linearGradient></defs><circle cx="230" cy="230" r="190" fill="none" stroke="rgba(201,168,76,0.08)" stroke-width="1.5"/><circle cx="230" cy="230" r="145" fill="none" stroke="rgba(201,168,76,0.12)" stroke-width="1"/><path d="M230 60L130 110v80c0 85 44 163 100 195 56-32 100-110 100-195v-80L230 60z" fill="url(#hsg)" opacity="0.85"/><path d="M195 225l26 26 44-52" stroke="#0b1120" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-28" style="background:#f8fafc">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center"><div class="sec-label">What We Offer</div><h2 class="sec-title">Our Professional Services</h2><p class="sec-desc">Comprehensive security solutions delivered by trained professionals across all 22 cities of Sindh province</p></div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+            <article class="svc-card fade-up" onclick="openBook('guard')">
+                <div class="svc-icon" style="background:linear-gradient(135deg,#fef3c7,#fde68a)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#92400e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                <h3 class="svc-title">Security Guards</h3>
+                <p class="svc-desc">Trained and verified guards for residential, commercial & industrial premises with 24/7 deployment.</p>
+                <ul class="svc-features"><li>✓ Verified & trained staff</li><li>✓ 24/7 availability</li><li>✓ Flexible shifts</li></ul>
+                <div class="svc-price"><span class="amount">Rs. 75,000</span><span class="period">/month</span></div>
+                <div class="svc-daily mb-3">or Rs. 3,500/day</div>
+                <div style="color:#b8860b;font-weight:600;font-size:0.9rem">Book Now →</div>
+            </article>
+            <article class="svc-card fade-up" onclick="openBook('escort')">
+                <div class="svc-icon" style="background:linear-gradient(135deg,#dbeafe,#bfdbfe)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+                <h3 class="svc-title">VIP Escorts</h3>
+                <p class="svc-desc">Professional armed & unarmed escort services for VIPs, businessmen, and high-profile individuals.</p>
+                <ul class="svc-features"><li>✓ Armed personnel available</li><li>✓ Route planning included</li><li>✓ Armored vehicles on request</li></ul>
+                <div class="svc-price"><span class="amount">Rs. 100,000</span><span class="period">/month</span></div>
+                <div class="svc-daily mb-3">or Rs. 5,000/day</div>
+                <div style="color:#b8860b;font-weight:600;font-size:0.9rem">Book Now →</div>
+            </article>
+            <article class="svc-card fade-up" onclick="openBook('bouncer')">
+                <div class="svc-icon" style="background:linear-gradient(135deg,#f3e8ff,#e9d5ff)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#6b21a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                <h3 class="svc-title">Bouncers</h3>
+                <p class="svc-desc">Professional bouncers for events, clubs, restaurants & private parties. Expert crowd management.</p>
+                <ul class="svc-features"><li>✓ Event management trained</li><li>✓ Crowd control experts</li><li>✓ Per event or hourly booking</li></ul>
+                <div class="svc-price"><span class="amount">Rs. 85,000</span><span class="period">/month</span></div>
+                <div class="svc-daily mb-3">or Rs. 4,000/day</div>
+                <div style="color:#b8860b;font-weight:600;font-size:0.9rem">Book Now →</div>
+            </article>
+            <article class="svc-card fade-up" onclick="openBook('cctv-install')">
+                <div class="svc-icon" style="background:linear-gradient(135deg,#e0e7ff,#c7d2fe)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3730a3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+                <h3 class="svc-title">CCTV Installation</h3>
+                <p class="svc-desc">Professional installation for homes, offices & warehouses. HD & 4K cameras with mobile monitoring.</p>
+                <ul class="svc-features"><li>✓ HD & 4K cameras</li><li>✓ Mobile monitoring setup</li><li>✓ Night vision capability</li></ul>
+                <div class="svc-price"><span class="amount">Rs. 15,000</span><span class="period">/camera</span></div>
+                <div class="svc-daily mb-3" style="background:linear-gradient(135deg,#8b5cf6,#6366f1)">Free maintenance</div>
+                <div style="color:#b8860b;font-weight:600;font-size:0.9rem">Book Now →</div>
+            </article>
+            <article class="svc-card fade-up" onclick="openBook('cctv-repair')">
+                <div class="svc-icon" style="background:linear-gradient(135deg,#ccfbf1,#99f6e4)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#065f46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+                <h3 class="svc-title">CCTV Repair</h3>
+                <p class="svc-desc">Expert repair for all brands. Same-day service with warranty on all repairs and quick response.</p>
+                <ul class="svc-features"><li>✓ All brands supported</li><li>✓ Same-day service</li><li>✓ Warranty on repairs</li></ul>
+                <div class="svc-price"><span class="amount">Rs. 3,000</span><span class="period">/visit</span></div>
+                <div class="svc-daily mb-3" style="background:linear-gradient(135deg,#8b5cf6,#6366f1)">Quick response</div>
+                <div style="color:#b8860b;font-weight:600;font-size:0.9rem">Book Now →</div>
+            </article>
+            <article class="svc-card fade-up" onclick="openBook('alarm')">
+                <div class="svc-icon" style="background:linear-gradient(135deg,#ffe4e6,#fecdd3)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#9f1239" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
+                <h3 class="svc-title">Alarm Systems</h3>
+                <p class="svc-desc">Burglar & fire alarm systems with smartphone alerts. Complete installation and 24/7 monitoring.</p>
+                <ul class="svc-features"><li>✓ Smart alerts</li><li>✓ Fire & burglar detection</li><li>✓ 24/7 monitoring</li></ul>
+                <div class="svc-price"><span class="amount">Rs. 20,000</span><span class="period">/setup</span></div>
+                <div class="svc-daily mb-3" style="background:linear-gradient(135deg,#8b5cf6,#6366f1)">Monthly monitoring</div>
+                <div style="color:#b8860b;font-weight:600;font-size:0.9rem">Book Now →</div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="py-20" style="background:linear-gradient(135deg,#0b1120,#1e293b)">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+            <div><div class="stat-val">5000+</div><div style="color:#94a3b8;font-size:0.88rem;font-weight:500;margin-top:6px">Satisfied Clients</div></div>
+            <div><div class="stat-val">500+</div><div style="color:#94a3b8;font-size:0.88rem;font-weight:500;margin-top:6px">Trained Guards</div></div>
+            <div><div class="stat-val">2000+</div><div style="color:#94a3b8;font-size:0.88rem;font-weight:500;margin-top:6px">CCTV Installed</div></div>
+            <div><div class="stat-val">22</div><div style="color:#94a3b8;font-size:0.88rem;font-weight:500;margin-top:6px">Cities Covered</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="py-28" style="background:#fff">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center"><div class="sec-label">Pricing Plans</div><h2 class="sec-title">Choose Your Package</h2><p class="sec-desc">Flexible monthly & daily pricing starting from Rs. 75,000/month or Rs. 2,500/day</p></div>
+        <div class="billing-toggle mb-14"><span style="font-size:0.88rem;font-weight:600;color:#475569">Monthly</span><div class="toggle-track" id="billToggle" onclick="toggleBill()"><div class="toggle-thumb" id="billDot"></div></div><span style="font-size:0.88rem;font-weight:600;color:#475569">Daily</span><span class="ml-3 text-xs font-bold" style="background:linear-gradient(135deg,#f97316,#ef4444);color:#fff;padding:4px 12px;border-radius:20px">Save on Monthly!</span></div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            <div class="price-card fade-up">
+                <div style="font-size:1.2rem;font-weight:700;color:#1e293b;margin-bottom:4px">Basic</div>
+                <div style="font-size:0.88rem;color:#64748b;margin-bottom:20px">For homes & small businesses</div>
+                <div class="monthly-v"><div class="price-amount" style="color:#1e293b">75K <span style="font-size:1rem;font-weight:500;opacity:0.5">/month</span></div></div>
+                <div class="daily-v" style="display:none"><div class="price-amount" style="color:#1e293b">3,500 <span style="font-size:1rem;font-weight:500;opacity:0.5">/day</span></div></div>
+                <ul class="price-features mt-7"><li style="color:#475569">✓ 2 Security Guards</li><li style="color:#475569">✓ Basic CCTV (4 cameras)</li><li style="color:#475569">✓ 12/7 Monitoring</li><li style="color:#475569">✓ Monthly maintenance</li></ul>
+                <button onclick="openBook('basic')" class="btn-gold w-full text-center justify-center" style="background:transparent;color:#c9a84c;border:2px solid #c9a84c">Select Plan</button>
+            </div>
+            <div class="price-card popular fade-up">
+                <div class="price-badge">Most Popular</div>
+                <div style="font-size:1.2rem;font-weight:700;margin-bottom:4px">Premium</div>
+                <div style="font-size:0.88rem;opacity:0.7;margin-bottom:20px">Complete business security</div>
+                <div class="monthly-v"><div class="price-amount" style="color:#e2c676">125K <span style="font-size:1rem;font-weight:500;opacity:0.5">/month</span></div></div>
+                <div class="daily-v" style="display:none"><div class="price-amount" style="color:#e2c676">5,500 <span style="font-size:1rem;font-weight:500;opacity:0.5">/day</span></div></div>
+                <ul class="price-features mt-7" style="color:#cbd5e1"><li>✓ 5 Security Guards</li><li>✓ HD CCTV (8 cameras)</li><li>✓ 24/7 Monitoring</li><li>✓ 1 VIP Escort</li><li>✓ Basic alarm system</li></ul>
+                <button onclick="openBook('premium')" class="btn-gold w-full text-center justify-center">Select Plan</button>
+            </div>
+            <div class="price-card fade-up">
+                <div style="font-size:1.2rem;font-weight:700;color:#1e293b;margin-bottom:4px">Enterprise</div>
+                <div style="font-size:0.88rem;color:#64748b;margin-bottom:20px">Full-scale operations</div>
+                <div class="monthly-v"><div class="price-amount" style="color:#1e293b">200K <span style="font-size:1rem;font-weight:500;opacity:0.5">/month</span></div></div>
+                <div class="daily-v" style="display:none"><div class="price-amount" style="color:#1e293b">8,000 <span style="font-size:1rem;font-weight:500;opacity:0.5">/day</span></div></div>
+                <ul class="price-features mt-7"><li style="color:#475569">✓ 10+ Security Guards</li><li style="color:#475569">✓ 4K CCTV (16 cameras)</li><li style="color:#475569">✓ 24/7 Live Monitoring</li><li style="color:#475569">✓ VIP + Bouncers</li><li style="color:#475569">✓ Advanced alarms</li></ul>
+                <button onclick="openBook('enterprise')" class="btn-gold w-full text-center justify-center" style="background:transparent;color:#c9a84c;border:2px solid #c9a84c">Select Plan</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PAYMENT -->
+<section id="payment" class="py-28" style="background:#f8fafc">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center"><div class="sec-label">Secure Payments</div><h2 class="sec-title">Payment Methods</h2><p class="sec-desc">Choose your preferred payment option. We accept digital & cash payments.</p></div>
+        <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            <article class="pay-card fade-up">
+                <div class="pay-icon" style="background:linear-gradient(135deg,#dcfce7,#bbf7d0)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+                <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:4px">EasyPaisa</h3>
+                <p style="color:#64748b;font-size:0.88rem">Fast mobile wallet payment</p>
+                <div class="pay-detail"><div style="font-size:0.72rem;font-weight:700;color:#94a3b8;text-transform:uppercase;margin-bottom:4px">Account</div><div style="font-size:1.2rem;font-weight:800;color:#059669">0317-2588509</div></div>
+                <div style="margin-top:16px;display:flex;align-items:center;gap:8px;font-size:0.88rem;color:#64748b">✓ Verified Account</div>
+            </article>
+            <article class="pay-card fade-up">
+                <div class="pay-icon" style="background:linear-gradient(135deg,#dbeafe,#bfdbfe)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 14v3M12 14v3M16 14v3"/></svg></div>
+                <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:4px">Bank Transfer</h3>
+                <p style="color:#64748b;font-size:0.88rem">Direct bank transfer</p>
+                <div class="pay-detail"><div style="font-size:0.72rem;font-weight:700;color:#94a3b8;text-transform:uppercase;margin-bottom:4px">Bank</div><div style="font-size:1rem;font-weight:700;color:#1e293b">Meezan Bank</div></div>
+                <div class="pay-detail" style="margin-top:8px"><div style="font-size:0.72rem;font-weight:700;color:#94a3b8;text-transform:uppercase;margin-bottom:4px">Account No.</div><div style="font-size:1rem;font-weight:700;color:#1e293b">00300110847236</div></div>
+                <div style="margin-top:16px;display:flex;align-items:center;gap:8px;font-size:0.88rem;color:#64748b">📄 Share receipt after transfer</div>
+            </article>
+            <article class="pay-card fade-up">
+                <div class="pay-icon" style="background:linear-gradient(135deg,#fef9c3,#fef08a)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ca8a04" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+                <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:4px">Cash on Delivery</h3>
+                <p style="color:#64748b;font-size:0.88rem">Pay when service is done</p>
+                <div class="pay-detail" style="background:#fefce8;border-color:#fef08a"><div style="font-size:0.88rem;font-weight:700;color:#854d0e;margin-bottom:8px">Available For:</div><ul style="color:#854d0e;font-size:0.88rem"><li style="padding:3px 0">✓ CCTV Installation</li><li style="padding:3px 0">✓ CCTV Repair</li><li style="padding:3px 0">✓ Alarm Setup</li><li style="padding:3px 0">✓ Daily Guards</li></ul></div>
+                <div style="margin-top:16px;display:flex;align-items:center;gap:8px;font-size:0.88rem;color:#64748b">✓ No advance payment required</div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- BOOKING CALENDAR -->
+<section id="booking" class="py-28" style="background:#fff">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center"><div class="sec-label">Book Appointment</div><h2 class="sec-title">Schedule Your Service</h2><p class="sec-desc">Select a date, time and book your security service appointment instantly</p></div>
+        <div class="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
+            <div class="fade-up">
+                <h3 style="font-size:1rem;font-weight:700;color:#1e293b;margin-bottom:16px">Select Date</h3>
+                <div style="background:#fff;border-radius:20px;border:1px solid #e2e8f0;padding:24px">
+                    <div class="flex items-center justify-between mb-5"><button onclick="calNav(-1)" style="width:36px;height:36px;border-radius:10px;background:#f1f5f9;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center" aria-label="Previous month">◀</button><span id="calLabel" style="font-weight:700;color:#1e293b"></span><button onclick="calNav(1)" style="width:36px;height:36px;border-radius:10px;background:#f1f5f9;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center" aria-label="Next month">▶</button></div>
+                    <div class="cal-grid" id="calGrid"></div>
+                </div>
+            </div>
+            <div class="fade-up">
+                <h3 style="font-size:1rem;font-weight:700;color:#1e293b;margin-bottom:16px">Select Time</h3>
+                <div class="time-slots mb-6" id="timeSlots"></div>
+                <div style="background:#f8fafc;border-radius:20px;padding:24px;border:1px solid #e2e8f0">
+                    <h4 style="font-weight:700;font-size:0.92rem;margin-bottom:16px">Quick Booking</h4>
+                    <div style="display:flex;flex-direction:column;gap:12px">
+                        <select id="qbSvc" class="select-field"><option value="">Select Service</option><option>Security Guards</option><option>VIP Escorts</option><option>Bouncers</option><option>CCTV Installation</option><option>CCTV Repair</option><option>Alarm System</option></select>
+                        <div class="grid grid-cols-2 gap-3"><select id="qbBill" class="select-field"><option>Monthly</option><option>Daily</option></select><select id="qbPay" class="select-field"><option value="">Payment</option><option>EasyPaisa</option><option>Bank Transfer</option><option>Cash on Delivery</option></select></div>
+                        <button onclick="quickBook()" class="btn-gold w-full text-center justify-center">Confirm Appointment</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TRACKER -->
+<section class="py-28" style="background:#f8fafc">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10"><div class="sec-label">Tracking</div><h2 class="sec-title">Track Your Booking</h2><p class="sec-desc">Enter your booking ID to check real-time status</p></div>
+        <div style="background:#fff;border-radius:20px;padding:32px;border:1px solid #e2e8f0">
+            <div class="flex gap-3 mb-6" style="flex-wrap:wrap"><input type="text" id="trackId" class="input-field flex-1" placeholder="Enter Booking ID (e.g., SS-123456)"><button onclick="trackBooking()" class="btn-gold">Track</button></div>
+            <div id="trackResult"></div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-28" style="background:#f8fafc">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div class="fade-up">
+                <div class="sec-label">About Us</div>
+                <h2 style="font-size:2rem;font-weight:800;color:#1e293b;margin-top:16px;margin-bottom:16px;line-height:1.2">Trusted Security Partner in Sindh Since 2014</h2>
+                <p style="color:#475569;font-size:1rem;margin-bottom:16px;line-height:1.7">Sindh Security is the leading security services provider in Sindh province. With 10+ years of experience, we offer guards, escorts, bouncers, CCTV, and alarm systems.</p>
+                <p style="color:#475569;margin-bottom:24px;line-height:1.7">Our 500+ trained professionals ensure your safety 24/7 across 22 cities. We use modern technology and follow international security standards.</p>
+                <div class="grid grid-cols-2 gap-5">
+                    <div style="display:flex;gap:12px;align-items:flex-start"><div style="width:40px;height:40px;border-radius:12px;background:#fef3c7;display:flex;align-items:center;justify-content:center;color:#92400e;flex-shrink:0">✓</div><div><div style="font-weight:700;font-size:0.9rem">Licensed & Certified</div><div style="color:#64748b;font-size:0.82rem">Government approved</div></div></div>
+                    <div style="display:flex;gap:12px;align-items:flex-start"><div style="width:40px;height:40px;border-radius:12px;background:#fef3c7;display:flex;align-items:center;justify-content:center;color:#92400e;flex-shrink:0">24/7</div><div><div style="font-weight:700;font-size:0.9rem">24/7 Available</div><div style="color:#64748b;font-size:0.82rem">Round the clock</div></div></div>
+                    <div style="display:flex;gap:12px;align-items:flex-start"><div style="width:40px;height:40px;border-radius:12px;background:#fef3c7;display:flex;align-items:center;justify-content:center;color:#92400e;flex-shrink:0">📍</div><div><div style="font-weight:700;font-size:0.9rem">All Sindh Cities</div><div style="color:#64748b;font-size:0.82rem">22 cities coverage</div></div></div>
+                    <div style="display:flex;gap:12px;align-items:flex-start"><div style="width:40px;height:40px;border-radius:12px;background:#fef3c7;display:flex;align-items:center;justify-content:center;color:#92400e;flex-shrink:0">💬</div><div><div style="font-weight:700;font-size:0.9rem">Dedicated Support</div><div style="color:#64748b;font-size:0.82rem">Personal manager</div></div></div>
+                </div>
+            </div>
+            <div class="fade-up">
+                <div style="background:linear-gradient(135deg,#0b1120,#1e293b);border-radius:24px;padding:32px;color:#fff">
+                    <div style="display:flex;flex-direction:column;gap:16px">
+                        <div style="background:rgba(255,255,255,0.1);border-radius:16px;padding:20px"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><span style="font-weight:600;font-size:0.9rem">Coverage</span><span style="color:#e2c676;font-weight:700">22 Cities</span></div><div style="width:100%;background:rgba(255,255,255,0.2);border-radius:9999px;height:10px"><div style="background:#e2c676;height:10px;border-radius:9999px;width:85%"></div></div></div>
+                        <div style="background:rgba(255,255,255,0.1);border-radius:16px;padding:20px"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><span style="font-weight:600;font-size:0.9rem">Satisfaction</span><span style="color:#e2c676;font-weight:700">98%</span></div><div style="width:100%;background:rgba(255,255,255,0.2);border-radius:9999px;height:10px"><div style="background:#e2c676;height:10px;border-radius:9999px;width:98%"></div></div></div>
+                        <div style="background:rgba(255,255,255,0.1);border-radius:16px;padding:20px"><div style="display:flex;justify-content:space-between;margin-bottom:8px"><span style="font-weight:600;font-size:0.9rem">Response Time</span><span style="color:#e2c676;font-weight:700">&lt; 30 min</span></div><div style="width:100%;background:rgba(255,255,255,0.2);border-radius:9999px;height:10px"><div style="background:#e2c676;height:10px;border-radius:9999px;width:92%"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-28" style="background:#fff">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center"><div class="sec-label">Testimonials</div><h2 class="sec-title">Client Reviews</h2><p class="sec-desc">Hear from our satisfied customers across Sindh</p></div>
+        <div class="grid md:grid-cols-3 gap-8">
+            <blockquote class="fade-up" style="background:#fff;border-radius:20px;padding:32px;border:1px solid #e2e8f0;position:relative">
+                <div style="font-size:4rem;color:#c9a84c;opacity:0.15;font-family:Georgia,serif;line-height:1;position:absolute;top:12px;left:20px">"</div>
+                <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;margin-top:12px"><div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f59e0b,#d97706);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:1rem">AK</div><div><div style="font-weight:700;font-size:0.92rem">Ahmed Khan</div><div style="color:#f59e0b;font-size:0.82rem">★★★★★</div></div></div>
+                <p style="color:#475569;font-size:0.9rem;line-height:1.7">"Guards our factory for 3 years. Professional, punctual, and reliable. Highly recommended!"</p>
+                <div style="color:#94a3b8;font-size:0.78rem;margin-top:12px">Factory Owner, Karachi</div>
+            </blockquote>
+            <blockquote class="fade-up" style="background:#fff;border-radius:20px;padding:32px;border:1px solid #e2e8f0;position:relative">
+                <div style="font-size:4rem;color:#c9a84c;opacity:0.15;font-family:Georgia,serif;line-height:1;position:absolute;top:12px;left:20px">"</div>
+                <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;margin-top:12px"><div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#1e293b,#334155);display:flex;align-items:center;justify-content:center;font-weight:700;color:#e2c676;font-size:1rem">SM</div><div><div style="font-weight:700;font-size:0.92rem">Sara Memon</div><div style="color:#f59e0b;font-size:0.82rem">★★★★★</div></div></div>
+                <p style="color:#475569;font-size:0.9rem;line-height:1.7">"16 CCTV cameras installed perfectly. Mobile monitoring works great. Amazing service quality!"</p>
+                <div style="color:#94a3b8;font-size:0.78rem;margin-top:12px">Business Manager, Hyderabad</div>
+            </blockquote>
+            <blockquote class="fade-up" style="background:#fff;border-radius:20px;padding:32px;border:1px solid #e2e8f0;position:relative">
+                <div style="font-size:4rem;color:#c9a84c;opacity:0.15;font-family:Georgia,serif;line-height:1;position:absolute;top:12px;left:20px">"</div>
+                <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;margin-top:12px"><div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#f59e0b,#d97706);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:1rem">RH</div><div><div style="font-weight:700;font-size:0.92rem">Raza Hussain</div><div style="color:#f59e0b;font-size:0.82rem">★★★★★</div></div></div>
+                <p style="color:#475569;font-size:0.9rem;line-height:1.7">"Bouncers for our wedding were excellent. Handled the crowd perfectly. Thank you!"</p>
+                <div style="color:#94a3b8;font-size:0.78rem;margin-top:12px">Event Organizer, Sukkur</div>
+            </blockquote>
+        </div>
+    </div>
+</section>
+
+<!-- CITIES -->
+<section class="py-28" style="background:linear-gradient(135deg,#0b1120,#1e293b)">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12"><div class="sec-label" style="color:#e2c676">Coverage</div><h2 style="font-size:2rem;font-weight:800;color:#fff;margin-top:12px">We Serve Across Sindh</h2></div>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
+            <div style="background:rgba(255,255,255,0.06);border-radius:12px;padding:16px;text-align:center;cursor:pointer;border:1px solid rgba(255,255,255,0.1)"><span style="color:#fff;font-weight:600;font-size:0.88rem">Karachi</span></div>
+            <div style="background:rgba(255,255,255,0.06);border-radius:12px;padding:16px;text-align:center;cursor:pointer;border:1px solid rgba(255,255,255,0.1)"><span style="color:#fff;font-weight:600;font-size:0.88rem">Hyderabad</span></div>
+            <div style="background:rgba(255,255,255,0.06);border-radius:12px;padding:16px;text-align:center;cursor:pointer;border:1px solid rgba(255,255,255,0.1)"><span style="color:#fff;font-weight:600;font-size:0.88rem">Sukkur</span></div>
+            <div style="background:rgba(255,255,255,0.06);border-radius:12px;padding:16px;text-align:center;cursor:pointer;border:1px solid rgba(255,255,255,0.1)"><span style="color:#fff;font-weight:600;font-size:0.88rem">Larkana</span></div>
+            <div style="background:rgba(255,255,255,0.06);border-radius:12px;padding:16px;text-align:center;cursor:pointer;border:1px solid rgba(255,255,255,0.1)"><span style="color:#fff;font-weight:600;font-size:0.88rem">Nawabshah</span></div>
+            <div style="background:rgba(255,255,255,0.06);border-radius:12px;padding:16px;text-align:center;cursor:pointer;border:1px solid rgba(255,255,255,0.1)"><span style="color:#fff;font-weight:600;font-size:0.88rem">Mirpurkhas</span></div>
+            <div style="background:rgba(255,255,255,0.06);border-radius:12px;padding:16px;text-align:center;cursor:pointer;border:1px solid rgba(255,255,255,0.1)"><span style="color:#fff;font-weight:600;font-size:0.88rem">Jacobabad</span></div>
+            <div style="background:rgba(255,255,255,0.06);border-radius:12px;padding:16px;text-align:center;cursor:pointer;border:1px solid rgba(255,255,255,0.1)"><span style="color:#fff;font-weight:600;font-size:0.88rem">Shikarpur</span></div>
+            <div style="background:rgba(255,255,255,0.06);border-radius:12px;padding:16px;text-align:center;cursor:pointer;border:1px solid rgba(255,255,255,0.1)"><span style="color:#fff;font-weight:600;font-size:0.88rem">Khairpur</span></div>
+            <div style="background:rgba(255,255,255,0.06);border-radius:12px;padding:16px;text-align:center;cursor:pointer;border:1px solid rgba(255,255,255,0.1)"><span style="color:#fff;font-weight:600;font-size:0.88rem">+ 12 More</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-28" style="background:#f8fafc">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center"><div class="sec-label">Get In Touch</div><h2 class="sec-title">Contact Us</h2><p class="sec-desc">Reach out and we'll respond within 1 hour</p></div>
+        <div class="grid lg:grid-cols-5 gap-12">
+            <div class="lg:col-span-2 space-y-6 fade-up" style="display:flex;flex-direction:column;gap:24px">
+                <div style="display:flex;gap:16px;align-items:flex-start"><div style="width:48px;height:48px;border-radius:14px;background:#fef3c7;display:flex;align-items:center;justify-content:center;color:#92400e;flex-shrink:0;font-size:1.2rem">📞</div><div><h4 style="font-weight:700;font-size:1rem">Phone / WhatsApp</h4><a href="tel:+923123140064" style="color:#475569;font-weight:600;display:block;margin-top:4px">0312-3140064</a><a href="tel:+923152571799" style="color:#475569;font-weight:600">0315-2571799</a></div></div>
+                <div style="display:flex;gap:16px;align-items:flex-start"><div style="width:48px;height:48px;border-radius:14px;background:#fef3c7;display:flex;align-items:center;justify-content:center;color:#92400e;flex-shrink:0;font-size:1.2rem">✉️</div><div><h4 style="font-weight:700;font-size:1rem">Email</h4><a href="mailto:faiqmirza301@gmail.com" style="color:#475569;font-weight:600">faiqmirza301@gmail.com</a></div></div>
+                <div style="display:flex;gap:16px;align-items:flex-start"><div style="width:48px;height:48px;border-radius:14px;background:#fef3c7;display:flex;align-items:center;justify-content:center;color:#92400e;flex-shrink:0;font-size:1.2rem">💰</div><div><h4 style="font-weight:700;font-size:1rem">EasyPaisa</h4><span style="color:#475569;font-weight:600">0317-2588509</span></div></div>
+                <div style="display:flex;gap:16px;align-items:flex-start"><div style="width:48px;height:48px;border-radius:14px;background:#fef3c7;display:flex;align-items:center;justify-content:center;color:#92400e;flex-shrink:0;font-size:1.2rem">📍</div><div><h4 style="font-weight:700;font-size:1rem">Head Office</h4><span style="color:#475569">Block 5, Clifton, Karachi</span></div></div>
+                <div style="margin-top:8px">
+                    <h4 style="font-weight:700;margin-bottom:12px;font-size:0.92rem">Follow Us</h4>
+                    <div style="display:flex;gap:12px">
+                        <a href="https://facebook.com/sindhsecurity" target="_blank" rel="noopener noreferrer" style="width:44px;height:44px;border-radius:12px;background:#fff;border:1px solid #e2e8f0;display:flex;align-items:center;justify-content:center;color:#64748b;text-decoration:none;transition:all .3s;font-size:1.1rem" aria-label="Facebook">f</a>
+                        <a href="https://instagram.com/sindhsecurity" target="_blank" rel="noopener noreferrer" style="width:44px;height:44px;border-radius:12px;background:#fff;border:1px solid #e2e8f0;display:flex;align-items:center;justify-content:center;color:#64748b;text-decoration:none;transition:all .3s;font-size:1.1rem" aria-label="Instagram">📷</a>
+                        <a href="https://linkedin.com/company/sindhsecurity" target="_blank" rel="noopener noreferrer" style="width:44px;height:44px;border-radius:12px;background:#fff;border:1px solid #e2e8f0;display:flex;align-items:center;justify-content:center;color:#64748b;text-decoration:none;transition:all .3s;font-size:1.1rem" aria-label="LinkedIn">in</a>
+                        <a href="https://twitter.com/sindhsecurity" target="_blank" rel="noopener noreferrer" style="width:44px;height:44px;border-radius:12px;background:#fff;border:1px solid #e2e8f0;display:flex;align-items:center;justify-content:center;color:#64748b;text-decoration:none;transition:all .3s;font-size:1.1rem" aria-label="Twitter">𝕏</a>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-3 fade-up">
+                <div style="background:#fff;border-radius:20px;padding:32px;border:1px solid #e2e8f0">
+                    <form id="contactForm" onsubmit="submitContact(event)">
+                        <div class="grid sm:grid-cols-2 gap-4 mb-4"><div><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="cfName">Full Name</label><input type="text" id="cfName" class="input-field" placeholder="Your name" required></div><div><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="cfPhone">Phone</label><input type="tel" id="cfPhone" class="input-field" placeholder="+92 xxx xxxxxxx" required></div></div>
+                        <div style="margin-bottom:16px"><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="cfEmail">Email</label><input type="email" id="cfEmail" class="input-field" placeholder="your@email.com" required></div>
+                        <div style="margin-bottom:16px"><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="cfSubject">Subject</label><select id="cfSubject" class="select-field" required><option value="">Select a topic</option><option>General Inquiry</option><option>Service Booking</option><option>Pricing</option><option>Complaint</option><option>Partnership</option></select></div>
+                        <div style="margin-bottom:20px"><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="cfMessage">Message</label><textarea id="cfMessage" class="textarea-field" rows="4" placeholder="Write your message..." required></textarea></div>
+                        <button type="submit" class="btn-gold w-full text-center justify-center">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===================== FOOTER - FIXED & CLEAR ===================== -->
+<footer style="background:#0b1120;color:#fff;padding:64px 0 32px">
+    <div style="max-width:1200px;margin:0 auto;padding:0 24px">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:48px;margin-bottom:48px">
+            
+            <!-- Column 1: Brand -->
+            <div>
+                <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px">
+                    <svg width="40" height="40" viewBox="0 0 100 100">
+                        <path d="M50 8L14 24v20c0 22 15.5 42 36 48 20.5-6 36-26 36-48V24L50 8z" fill="#c9a84c" opacity="0.9"/>
+                        <path d="M38 52l8 8 16-18" stroke="#0b1120" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <div>
+                        <span style="color:#fff;font-weight:800;font-size:1.15rem;letter-spacing:1px">SINDH</span>
+                        <span style="color:#c9a84c;font-weight:800;font-size:1.15rem;letter-spacing:1px;margin-left:4px">SECURITY</span>
+                    </div>
+                </div>
+                <p style="color:#cbd5e1;font-size:0.95rem;line-height:1.8;margin-bottom:20px">Pakistan's trusted security services provider since 2014. Protecting lives and properties across Sindh.</p>
+                <div style="display:flex;gap:10px">
+                    <a href="https://facebook.com/sindhsecurity" target="_blank" rel="noopener noreferrer" style="width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;color:#cbd5e1;text-decoration:none;font-weight:700;transition:all .3s;font-size:0.9rem" onmouseover="this.style.background='#c9a84c';this.style.color='#0b1120'" onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='#cbd5e1'" aria-label="Facebook">f</a>
+                    <a href="https://instagram.com/sindhsecurity" target="_blank" rel="noopener noreferrer" style="width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;color:#cbd5e1;text-decoration:none;font-weight:700;transition:all .3s;font-size:0.9rem" onmouseover="this.style.background='#c9a84c';this.style.color='#0b1120'" onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='#cbd5e1'" aria-label="Instagram">📷</a>
+                    <a href="https://linkedin.com/company/sindhsecurity" target="_blank" rel="noopener noreferrer" style="width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;color:#cbd5e1;text-decoration:none;font-weight:700;transition:all .3s;font-size:0.85rem" onmouseover="this.style.background='#c9a84c';this.style.color='#0b1120'" onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='#cbd5e1'" aria-label="LinkedIn">in</a>
+                    <a href="https://twitter.com/sindhsecurity" target="_blank" rel="noopener noreferrer" style="width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;color:#cbd5e1;text-decoration:none;font-weight:700;transition:all .3s;font-size:0.95rem" onmouseover="this.style.background='#c9a84c';this.style.color='#0b1120'" onmouseout="this.style.background='rgba(255,255,255,0.08)';this.style.color='#cbd5e1'" aria-label="Twitter">𝕏</a>
+                </div>
+            </div>
+
+            <!-- Column 2: Services -->
+            <div>
+                <h4 style="color:#fff;font-size:1.05rem;font-weight:700;margin-bottom:20px;padding-bottom:12px;border-bottom:2px solid #c9a84c;display:inline-block">Services</h4>
+                <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px">
+                    <li><a href="#services" style="color:#cbd5e1;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .2s;display:inline-block" onmouseover="this.style.color='#c9a84c';this.style.paddingLeft='8px'" onmouseout="this.style.color='#cbd5e1';this.style.paddingLeft='0'">🛡️ Security Guards</a></li>
+                    <li><a href="#services" style="color:#cbd5e1;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .2s;display:inline-block" onmouseover="this.style.color='#c9a84c';this.style.paddingLeft='8px'" onmouseout="this.style.color='#cbd5e1';this.style.paddingLeft='0'">👔 VIP Escorts</a></li>
+                    <li><a href="#services" style="color:#cbd5e1;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .2s;display:inline-block" onmouseover="this.style.color='#c9a84c';this.style.paddingLeft='8px'" onmouseout="this.style.color='#cbd5e1';this.style.paddingLeft='0'">🥊 Bouncers</a></li>
+                    <li><a href="#services" style="color:#cbd5e1;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .2s;display:inline-block" onmouseover="this.style.color='#c9a84c';this.style.paddingLeft='8px'" onmouseout="this.style.color='#cbd5e1';this.style.paddingLeft='0'">📹 CCTV Installation</a></li>
+                    <li><a href="#services" style="color:#cbd5e1;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .2s;display:inline-block" onmouseover="this.style.color='#c9a84c';this.style.paddingLeft='8px'" onmouseout="this.style.color='#cbd5e1';this.style.paddingLeft='0'">🔧 CCTV Repair</a></li>
+                    <li><a href="#services" style="color:#cbd5e1;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .2s;display:inline-block" onmouseover="this.style.color='#c9a84c';this.style.paddingLeft='8px'" onmouseout="this.style.color='#cbd5e1';this.style.paddingLeft='0'">🚨 Alarm Systems</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Company -->
+            <div>
+                <h4 style="color:#fff;font-size:1.05rem;font-weight:700;margin-bottom:20px;padding-bottom:12px;border-bottom:2px solid #c9a84c;display:inline-block">Company</h4>
+                <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px">
+                    <li><a href="#about" style="color:#cbd5e1;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .2s;display:inline-block" onmouseover="this.style.color='#c9a84c';this.style.paddingLeft='8px'" onmouseout="this.style.color='#cbd5e1';this.style.paddingLeft='0'">About Us</a></li>
+                    <li><a href="#" style="color:#cbd5e1;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .2s;display:inline-block" onmouseover="this.style.color='#c9a84c';this.style.paddingLeft='8px'" onmouseout="this.style.color='#cbd5e1';this.style.paddingLeft='0'">Careers</a></li>
+                    <li><a href="#" style="color:#cbd5e1;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .2s;display:inline-block" onmouseover="this.style.color='#c9a84c';this.style.paddingLeft='8px'" onmouseout="this.style.color='#cbd5e1';this.style.paddingLeft='0'">Privacy Policy</a></li>
+                    <li><a href="#" style="color:#cbd5e1;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .2s;display:inline-block" onmouseover="this.style.color='#c9a84c';this.style.paddingLeft='8px'" onmouseout="this.style.color='#cbd5e1';this.style.paddingLeft='0'">Terms of Service</a></li>
+                    <li><a href="#contact" style="color:#cbd5e1;text-decoration:none;font-size:0.95rem;font-weight:500;transition:all .2s;display:inline-block" onmouseover="this.style.color='#c9a84c';this.style.paddingLeft='8px'" onmouseout="this.style.color='#cbd5e1';this.style.paddingLeft='0'">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact -->
+            <div>
+                <h4 style="color:#fff;font-size:1.05rem;font-weight:700;margin-bottom:20px;padding-bottom:12px;border-bottom:2px solid #c9a84c;display:inline-block">Contact</h4>
+                <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:14px">
+                    <li style="display:flex;align-items:center;gap:10px">
+                        <span style="color:#c9a84c;font-size:1.1rem">📞</span>
+                        <a href="tel:+923123140064" style="color:#e2e8f0;text-decoration:none;font-size:0.95rem;font-weight:600">0312-3140064</a>
+                    </li>
+                    <li style="display:flex;align-items:center;gap:10px">
+                        <span style="color:#c9a84c;font-size:1.1rem">📞</span>
+                        <a href="tel:+923152571799" style="color:#e2e8f0;text-decoration:none;font-size:0.95rem;font-weight:600">0315-2571799</a>
+                    </li>
+                    <li style="display:flex;align-items:center;gap:10px">
+                        <span style="color:#c9a84c;font-size:1.1rem">✉️</span>
+                        <a href="mailto:faiqmirza301@gmail.com" style="color:#e2e8f0;text-decoration:none;font-size:0.95rem;font-weight:600">faiqmirza301@gmail.com</a>
+                    </li>
+                    <li style="display:flex;align-items:center;gap:10px">
+                        <span style="color:#c9a84c;font-size:1.1rem">💰</span>
+                        <span style="color:#e2e8f0;font-size:0.95rem;font-weight:600">EP: 0317-2588509</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div style="border-top:1px solid rgba(255,255,255,0.1);padding-top:24px;text-align:center">
+            <p style="color:#94a3b8;font-size:0.9rem;font-weight:500">© 2026 Sindh Security. All rights reserved. | Designed with ❤️ in Sindh, Pakistan</p>
+        </div>
+    </div>
+</footer>
+
+<!-- BOOKING MODAL -->
+<div class="modal-bg" id="bookModal">
+    <div class="modal-box">
+        <div class="modal-head">
+            <button onclick="closeBook()" class="modal-close" aria-label="Close">✕</button>
+            <h3 style="font-size:1.25rem;font-weight:700">Book a Service</h3>
+            <p style="color:#94a3b8;font-size:0.88rem;margin-top:4px">Fill details — we'll call within 1 hour</p>
+        </div>
+        <div class="modal-body">
+            <form id="bookingForm" onsubmit="submitBook(event)">
+                <div class="grid sm:grid-cols-2 gap-4 mb-4"><div><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="bkName">Full Name *</label><input type="text" id="bkName" class="input-field" placeholder="Your name" required></div><div><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="bkPhone">Phone *</label><input type="tel" id="bkPhone" class="input-field" placeholder="+92 xxx xxxxxxx" required></div></div>
+                <div style="margin-bottom:16px"><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="bkEmail">Email *</label><input type="email" id="bkEmail" class="input-field" placeholder="your@email.com" required></div>
+                <div style="margin-bottom:16px"><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="bkSvc">Service *</label><select id="bkSvc" class="select-field" required><option value="">Select service</option><option value="guard">Security Guards</option><option value="escort">VIP Escorts</option><option value="bouncer">Bouncers</option><option value="cctv-install">CCTV Installation</option><option value="cctv-repair">CCTV Repair</option><option value="alarm">Alarm System</option><option value="basic">Basic (Rs.75K/mo)</option><option value="premium">Premium (Rs.125K/mo)</option><option value="enterprise">Enterprise (Rs.200K/mo)</option></select></div>
+                <div class="grid sm:grid-cols-2 gap-4 mb-4"><div><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="bkBill">Billing</label><select id="bkBill" class="select-field"><option>Monthly</option><option>Daily</option></select></div><div><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="bkCity">City *</label><select id="bkCity" class="select-field" required><option value="">Select city</option><option>Karachi</option><option>Hyderabad</option><option>Sukkur</option><option>Larkana</option><option>Other</option></select></div></div>
+                <div style="margin-bottom:16px"><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="bkDate">Preferred Date</label><input type="date" id="bkDate" class="input-field"></div>
+                <div style="margin-bottom:16px"><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="bkPay">Payment *</label><select id="bkPay" class="select-field" required><option value="">Select method</option><option>EasyPaisa (0317-2588509)</option><option>Bank Transfer (Meezan Bank)</option><option>Cash on Delivery</option></select></div>
+                <div style="margin-bottom:20px"><label style="display:block;font-size:0.88rem;font-weight:600;color:#334155;margin-bottom:6px" for="bkNotes">Notes</label><textarea id="bkNotes" class="textarea-field" rows="3" placeholder="Any special requirements..."></textarea></div>
+                <button type="submit" class="btn-gold w-full text-center justify-center text-base">Submit Booking</button>
+                <p style="text-align:center;color:#94a3b8;font-size:0.78rem;margin-top:12px">We'll call you within 1 hour to confirm</p>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- CHAT WIDGET -->
+<button onclick="toggleChat()" class="chat-fab" id="chatFab" aria-label="Open live chat">💬</button>
+<div class="chat-box" id="chatBox">
+    <div class="chat-head">
+        <div style="display:flex;align-items:center;gap:12px"><div style="width:40px;height:40px;background:rgba(255,255,255,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center">🛡️</div><div><h4 style="font-weight:700;font-size:0.92rem">Sindh Security</h4><div style="display:flex;align-items:center;gap:6px;color:#4ade80;font-size:0.78rem"><div style="width:7px;height:7px;background:#4ade80;border-radius:50%"></div>Online</div></div></div>
+        <button onclick="toggleChat()" style="color:#fff;cursor:pointer;background:none;border:none;font-size:1.2rem" aria-label="Close chat">✕</button>
+    </div>
+    <div class="chat-body" id="chatBody">
+        <div class="chat-bubble bot">Assalam u Alaikum! 👋 Welcome to Sindh Security. How can I help you today?
+            <div class="chat-options" id="chatOpts">
+                <button class="chat-opt" onclick="chatSel('pricing')">💰 Pricing</button>
+                <button class="chat-opt" onclick="chatSel('booking')">📝 Book Service</button>
+                <button class="chat-opt" onclick="chatSel('cctv')">📹 CCTV</button>
+                <button class="chat-opt" onclick="chatSel('guards')">🛡️ Guards</button>
+                <button class="chat-opt" onclick="chatSel('payment')">💳 Payment</button>
+                <button class="chat-opt" onclick="chatSel('other')">❓ Other</button>
+            </div>
+        </div>
+    </div>
+    <div class="chat-foot">
+        <input type="text" id="chatInput" class="chat-input" placeholder="Type a message..." onkeypress="if(event.key==='Enter')sendChat()" aria-label="Chat message">
+        <button onclick="sendChat()" class="chat-send" aria-label="Send message">➤</button>
+    </div>
+</div>
+
+<!-- WHATSAPP -->
+<a href="https://wa.me/923123140064?text=Hello%20Sindh%20Security" target="_blank" rel="noopener noreferrer" class="wa-btn" aria-label="Chat on WhatsApp" style="font-size:1.4rem">💬</a>
+
+<!-- SCROLL TOP -->
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top">↑</button>
+
+<!-- NOTIFICATION -->
+<div class="notif" id="notif"><span id="notifText"></span></div>
+
+<!-- ADMIN PANEL -->
+<div class="admin-wrap" id="adminPanel">
+    <div class="admin-side" id="adminSide">
+        <div style="padding:20px;border-bottom:1px solid rgba(255,255,255,0.1)"><div style="display:flex;align-items:center;gap:10px"><svg width="28" height="28" viewBox="0 0 100 100"><path d="M50 8L14 24v20c0 22 15.5 42 36 48 20.5-6 36-26 36-48V24L50 8z" fill="#c9a84c" opacity="0.9"/><path d="M38 52l8 8 16-18" stroke="#0b1120" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span style="font-weight:700;font-size:0.92rem">SINDH <span style="color:#c9a84c">ADMIN</span></span></div></div>
+        <nav class="admin-nav">
+            <div class="admin-nav-item active" onclick="admTab('dash',this)">📊 Dashboard</div>
+            <div class="admin-nav-item" onclick="admTab('book',this)">📅 Bookings</div>
+            <div class="admin-nav-item" onclick="admTab('cust',this)">👥 Customers</div>
+            <div class="admin-nav-item" onclick="admTab('rev',this)">💰 Revenue</div>
+            <div class="admin-nav-item" onclick="admTab('msg',this)">💬 Messages</div>
+            <div class="admin-nav-item" onclick="admTab('set',this)">⚙️ Settings</div>
+        </nav>
+        <div style="padding:16px;border-top:1px solid rgba(255,255,255,0.1)"><button onclick="closeAdmin()" style="color:#94a3b8;cursor:pointer;background:none;border:none;font-size:0.88rem;display:flex;align-items:center;gap:8px">← Back to Website</button></div>
+    </div>
+    <div class="admin-main">
+        <div id="t-dash" class="adm-tab" style="padding:32px">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:32px;flex-wrap:wrap;gap:16px"><div><h2 style="font-size:1.5rem;font-weight:800;color:#1e293b">Dashboard</h2><p style="color:#64748b;font-size:0.88rem">Welcome back! Here's your overview.</p></div><button onclick="closeAdmin()" class="btn-glass" style="color:#475569;border-color:#e2e8f0">View Site</button></div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-bottom:32px">
+                <div class="adm-stat"><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px"><div style="width:40px;height:40px;border-radius:10px;background:#dbeafe;display:flex;align-items:center;justify-content:center">📅</div><span style="color:#16a34a;font-size:0.78rem;font-weight:700">+12%</span></div><div style="font-size:1.5rem;font-weight:800;color:#1e293b" id="statBookings">0</div><div style="color:#64748b;font-size:0.82rem">Total Bookings</div></div>
+                <div class="adm-stat"><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px"><div style="width:40px;height:40px;border-radius:10px;background:#dcfce7;display:flex;align-items:center;justify-content:center">👥</div><span style="color:#16a34a;font-size:0.78rem;font-weight:700">+8%</span></div><div style="font-size:1.5rem;font-weight:800;color:#1e293b" id="statCustomers">0</div><div style="color:#64748b;font-size:0.82rem">Customers</div></div>
+                <div class="adm-stat"><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px"><div style="width:40px;height:40px;border-radius:10px;background:#fef3c7;display:flex;align-items:center;justify-content:center">💰</div><span style="color:#16a34a;font-size:0.78rem;font-weight:700">+18%</span></div><div style="font-size:1.5rem;font-weight:800;color:#1e293b" id="statRevenue">Rs. 0</div><div style="color:#64748b;font-size:0.82rem">Total Revenue</div></div>
+                <div class="adm-stat"><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px"><div style="width:40px;height:40px;border-radius:10px;background:#f3e8ff;display:flex;align-items:center;justify-content:center">⭐</div><span style="color:#16a34a;font-size:0.78rem;font-weight:700">98%</span></div><div style="font-size:1.5rem;font-weight:800;color:#1e293b">4.9</div><div style="color:#64748b;font-size:0.82rem">Avg Rating</div></div>
+            </div>
+            <div style="background:#fff;border-radius:16px;border:1px solid #e2e8f0;padding:24px"><h3 style="font-weight:700;margin-bottom:16px">Recent Bookings</h3><div style="overflow-x:auto"><table class="adm-table"><thead><tr><th>ID</th><th>Customer</th><th>Service</th><th>Date</th><th>Payment</th><th>Status</th><th>Actions</th></tr></thead><tbody id="dashTable"></tbody></table></div></div>
+        </div>
+        <div id="t-book" class="adm-tab" style="padding:32px;display:none">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:32px;flex-wrap:wrap;gap:16px"><div><h2 style="font-size:1.5rem;font-weight:800;color:#1e293b">All Bookings</h2><p style="color:#64748b;font-size:0.88rem">Manage all service bookings</p></div><div style="display:flex;gap:12px"><select id="filterStatus" onchange="filterBookings()" class="select-field" style="width:auto;padding:8px 16px;font-size:0.82rem"><option value="all">All Status</option><option value="pending">Pending</option><option value="confirmed">Confirmed</option><option value="completed">Completed</option><option value="cancelled">Cancelled</option></select><button onclick="exportData()" class="btn-gold" style="font-size:0.82rem;padding:8px 16px">Export Data</button></div></div>
+            <div style="background:#fff;border-radius:16px;border:1px solid #e2e8f0;overflow-x:auto"><table class="adm-table"><thead><tr><th>ID</th><th>Customer</th><th>Phone</th><th>Service</th><th>City</th><th>Date</th><th>Payment</th><th>Status</th><th>Actions</th></tr></thead><tbody id="allBookTable"></tbody></table></div>
+        </div>
+        <div id="t-cust" class="adm-tab" style="padding:32px;display:none"><h2 style="font-size:1.5rem;font-weight:800;color:#1e293b;margin-bottom:32px">Customers</h2><div style="background:#fff;border-radius:16px;border:1px solid #e2e8f0;overflow-x:auto"><table class="adm-table"><thead><tr><th>Name</th><th>Phone</th><th>Email</th><th>City</th><th>Bookings</th><th>Last Active</th></tr></thead><tbody id="custTable"></tbody></table></div></div>
+        <div id="t-rev" class="adm-tab" style="padding:32px;display:none"><h2 style="font-size:1.5rem;font-weight:800;color:#1e293b;margin-bottom:32px">Revenue Overview</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-bottom:32px"><div class="adm-stat"><div style="color:#64748b;font-size:0.82rem;margin-bottom:4px">This Month</div><div style="font-size:1.8rem;font-weight:800;color:#16a34a" id="revMonth">Rs. 0</div></div><div class="adm-stat"><div style="color:#64748b;font-size:0.82rem;margin-bottom:4px">This Year</div><div style="font-size:1.8rem;font-weight:800;color:#16a34a" id="revYear">Rs. 0</div></div><div class="adm-stat"><div style="color:#64748b;font-size:0.82rem;margin-bottom:4px">Pending</div><div style="font-size:1.8rem;font-weight:800;color:#d97706" id="revPending">Rs. 0</div></div></div><div style="background:#fff;border-radius:16px;border:1px solid #e2e8f0;padding:24px"><h3 style="font-weight:700;margin-bottom:20px">Revenue by Service</h3><div id="revBars" style="display:flex;flex-direction:column;gap:16px"></div></div></div>
+        <div id="t-msg" class="adm-tab" style="padding:32px;display:none"><h2 style="font-size:1.5rem;font-weight:800;color:#1e293b;margin-bottom:32px">Messages</h2><div style="background:#fff;border-radius:16px;border:1px solid #e2e8f0;overflow-x:auto"><table class="adm-table"><thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Subject</th><th>Date</th><th>Status</th></tr></thead><tbody id="msgTable"></tbody></table></div></div>
+        <div id="t-set" class="adm-tab" style="padding:32px;display:none"><h2 style="font-size:1.5rem;font-weight:800;color:#1e293b;margin-bottom:32px">Settings</h2><div style="max-width:600px;display:flex;flex-direction:column;gap:24px"><div style="background:#fff;border-radius:16px;border:1px solid #e2e8f0;padding:24px"><h3 style="font-weight:700;margin-bottom:20px">Contact Info</h3><div style="display:flex;flex-direction:column;gap:16px"><div><label style="font-size:0.88rem;font-weight:600;color:#334155;display:block;margin-bottom:6px">Phone 1</label><input id="setPhone1" class="input-field" value="0312-3140064"></div><div><label style="font-size:0.88rem;font-weight:600;color:#334155;display:block;margin-bottom:6px">Phone 2</label><input id="setPhone2" class="input-field" value="0315-2571799"></div><div><label style="font-size:0.88rem;font-weight:600;color:#334155;display:block;margin-bottom:6px">Email</label><input id="setEmail" class="input-field" value="faiqmirza301@gmail.com"></div><div><label style="font-size:0.88rem;font-weight:600;color:#334155;display:block;margin-bottom:6px">EasyPaisa</label><input id="setEP" class="input-field" value="0317-2588509"></div><div><label style="font-size:0.88rem;font-weight:600;color:#334155;display:block;margin-bottom:6px">Bank Account</label><input id="setBank" class="input-field" value="00300110847236"></div></div><button onclick="saveSettings()" class="btn-gold mt-4">Save Changes</button></div><div style="background:#fff;border-radius:16px;border:1px solid #e2e8f0;padding:24px"><h3 style="font-weight:700;margin-bottom:16px">Data Management</h3><div style="display:flex;gap:12px;flex-wrap:wrap"><button onclick="exportData()" class="btn-gold" style="font-size:0.82rem;padding:10px 20px">Export All Data (JSON)</button><button onclick="if(confirm('Clear ALL data? This cannot be undone!')){clearAllData()}" class="btn-glass" style="font-size:0.82rem;padding:10px 20px;color:#ef4444;border-color:#ef4444">Clear All Data</button></div></div></div></div>
+    </div>
+</div>
+
+<script>
+// ===== STATE =====
+let bookings=JSON.parse(localStorage.getItem('ss_bookings')||'[]');
+let contacts=JSON.parse(localStorage.getItem('ss_contacts')||'[]');
+let chatOpen=false,calDate=new Date(),selDate=null,selTime=null,isMonthly=true;
+
+const SP={guard:{mo:'75,000',dy:'3,500',l:'Security Guards'},escort:{mo:'100,000',dy:'5,000',l:'VIP Escort'},bouncer:{mo:'85,000',dy:'4,000',l:'Bouncer'},'cctv-install':{mo:'15,000/cam',dy:'15,000/cam',l:'CCTV Installation'},'cctv-repair':{mo:'3,000/visit',dy:'3,000/visit',l:'CCTV Repair'},alarm:{mo:'20,000/setup',dy:'20,000/setup',l:'Alarm System'},basic:{mo:'75,000',dy:'3,500',l:'Basic Package'},premium:{mo:'125,000',dy:'5,500',l:'Premium Package'},enterprise:{mo:'200,000',dy:'8,000',l:'Enterprise Package'}};
+
+// ===== NAVBAR =====
+window.addEventListener('scroll',()=>{document.getElementById('mainNav').classList.toggle('scrolled',window.scrollY>50);document.getElementById('scrollTop').classList.toggle('show',window.scrollY>500)});
+
+// ===== MOBILE =====
+function toggleMob(){const m=document.getElementById('mobMenu');m.classList.toggle('show');document.body.style.overflow=m.classList.contains('show')?'hidden':''}
+
+// ===== BILLING =====
+function toggleBill(){isMonthly=!isMonthly;document.getElementById('billToggle').classList.toggle('active',!isMonthly);document.querySelectorAll('.monthly-v').forEach(e=>e.style.display=isMonthly?'':'none');document.querySelectorAll('.daily-v').forEach(e=>e.style.display=isMonthly?'none':'')}
+
+// ===== NOTIFICATION =====
+function showNotif(msg,type='success'){const n=document.getElementById('notif');n.className='notif notif-'+type+' show';document.getElementById('notifText').textContent=msg;setTimeout(()=>n.classList.remove('show'),4000)}
+
+// ===== COPY =====
+function copyClip(text,msg){if(navigator.clipboard){navigator.clipboard.writeText(text).then(()=>showNotif(msg)).catch(()=>fallbackCopy(text,msg))}else{fallbackCopy(text,msg)}}
+function fallbackCopy(text,msg){const ta=document.createElement('textarea');ta.value=text;ta.style.cssText='position:fixed;left:-9999px';document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);showNotif(msg)}
+
+// ===== BOOKING MODAL =====
+function openBook(svc){document.getElementById('bookModal').classList.add('show');document.body.style.overflow='hidden';if(svc)document.getElementById('bkSvc').value=svc;document.getElementById('bkDate').min=new Date().toISOString().split('T')[0]}
+function closeBook(){document.getElementById('bookModal').classList.remove('show');document.body.style.overflow=''}
+document.getElementById('bookModal').addEventListener('click',function(e){if(e.target===this)closeBook()});
+
+function gv(id){const el=document.getElementById(id);return el?el.value.trim():''}
+function sd(key,data){try{localStorage.setItem(key,JSON.stringify(data))}catch(e){}}
+
+function submitBook(e){
+    e.preventDefault();
+    const b={id:'SS-'+Date.now().toString().slice(-6),name:gv('bkName'),phone:gv('bkPhone'),email:gv('bkEmail'),service:gv('bkSvc'),billing:gv('bkBill'),city:gv('bkCity'),date:gv('bkDate')||'Not specified',payment:gv('bkPay'),notes:gv('bkNotes'),status:'pending',createdAt:new Date().toISOString()};
+    if(!b.name||!b.phone||!b.email||!b.service||!b.city||!b.payment){showNotif('Please fill all required fields!','error');return}
+    bookings.push(b);sd('ss_bookings',bookings);
+    showNotif('Booking '+b.id+' submitted! We\'ll call within 1 hour.','success');
+    document.getElementById('bookingForm').reset();setTimeout(closeBook,1500);
+}
+
+function submitContact(e){
+    e.preventDefault();
+    const c={name:gv('cfName'),phone:gv('cfPhone'),email:gv('cfEmail'),subject:gv('cfSubject'),message:gv('cfMessage'),date:new Date().toLocaleDateString(),status:'unread'};
+    contacts.push(c);sd('ss_contacts',contacts);
+    showNotif('Message sent! We will respond soon.','success');document.getElementById('contactForm').reset();
+}
+
+// ===== CALENDAR =====
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+
+function renderCal(){
+    const g=document.getElementById('calGrid');
+    document.getElementById('calLabel').textContent=MONTHS[calDate.getMonth()]+' '+calDate.getFullYear();
+    let h='';
+    DAYS.forEach(d=>h+=`<div class="cal-day-h">${d}</div>`);
+    const fd=new Date(calDate.getFullYear(),calDate.getMonth(),1).getDay();
+    const dim=new Date(calDate.getFullYear(),calDate.getMonth()+1,0).getDate();
+    const today=new Date();today.setHours(0,0,0,0);
+    for(let i=0;i<fd;i++)h+='<div class="cal-day empty"></div>';
+    for(let d=1;d<=dim;d++){
+        const thisD=new Date(calDate.getFullYear(),calDate.getMonth(),d);
+        const isT=thisD.getTime()===today.getTime();
+        const isS=selDate&&thisD.getTime()===selDate.getTime();
+        const isP=thisD<today;
+        let cls='cal-day';if(isT)cls+=' today';if(isS)cls+=' selected';if(isP)cls+=' disabled';
+        h+=`<div class="${cls}" onclick="selCalDate(${calDate.getFullYear()},${calDate.getMonth()},${d})">${d}</div>`;
+    }
+    g.innerHTML=h;
+}
+function selCalDate(y,m,d){selDate=new Date(y,m,d);renderCal();const bi=document.getElementById('bkDate');if(bi)bi.value=selDate.toISOString().split('T')[0]}
+function calNav(dir){calDate.setMonth(calDate.getMonth()+dir);renderCal()}
+
+// ===== TIME SLOTS =====
+function renderTimeSlots(){
+    const slots=['09:00 AM','10:00 AM','11:00 AM','12:00 PM','01:00 PM','02:00 PM','03:00 PM','04:00 PM','05:00 PM'];
+    let h='';slots.forEach(t=>{h+=`<div class="time-slot" onclick="selTimeSlot(this,'${t}')">${t}</div>`});
+    document.getElementById('timeSlots').innerHTML=h;
+}
+function selTimeSlot(el,t){document.querySelectorAll('.time-slot').forEach(s=>s.classList.remove('active'));el.classList.add('active');selTime=t}
+
+function quickBook(){
+    const svc=gv('qbSvc'),pay=gv('qbPay');
+    if(!svc){showNotif('Please select a service!','error');return}
+    if(!selDate){showNotif('Please select a date!','error');return}
+    if(!pay){showNotif('Please select payment method!','error');return}
+    const b={id:'SS-'+Date.now().toString().slice(-6),name:'Walk-in Customer',phone:'Not provided',email:'Not provided',service:svc.toLowerCase().replace(/\s+/g,'-'),billing:gv('qbBill'),city:'Not specified',date:selDate.toLocaleDateString()+(selTime?' at '+selTime:''),payment:pay,notes:'Quick booking from calendar',status:'pending',createdAt:new Date().toISOString()};
+    bookings.push(b);sd('ss_bookings',bookings);
+    showNotif('Appointment booked! ID: '+b.id,'success');
+    document.getElementById('qbSvc').value='';document.getElementById('qbPay').value='';selDate=null;selTime=null;renderCal();renderTimeSlots();
+}
+
+// ===== TRACKER =====
+function trackBooking(){
+    const id=gv('trackId').trim(),res=document.getElementById('trackResult');
+    if(!id){showNotif('Please enter a Booking ID','error');return}
+    const b=bookings.find(x=>x.id.toUpperCase()===id.toUpperCase());
+    if(!b){res.innerHTML='<div style="text-align:center;padding:24px;color:#ef4444;font-weight:600">❌ Booking ID "'+id+'" not found.</div>';return}
+    const cancelled=b.status==='cancelled';
+    const steps=[{l:'Booking Received',t:'Submitted'},{l:'Under Review',t:'Team reviewing'},{l:'Confirmed',t:'Booking confirmed'},{l:'Completed',t:'Service delivered'}];
+    let html='<div class="tracker-card"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;flex-wrap:wrap;gap:8px"><div><h4 style="font-weight:700;font-size:1.1rem">'+b.id+'</h4><p style="color:#64748b;font-size:0.88rem">'+SP[b.service]?.l||b.service+'</p></div><span class="badge '+(cancelled?'badge-cancelled':'badge-'+b.status)+'">'+b.status+'</span></div>';
+    steps.forEach((s,i)=>{let dot='wait';if(cancelled){dot=i===0?'done':'wait'}else if(b.status==='completed'&&i<4)dot='done';else if(b.status==='confirmed'&&i<3)dot='done';else if(b.status==='pending'&&i<2)dot=i===0?'done':'active';
+    html+='<div class="tracker-step"><div class="tracker-dot '+dot+'">'+(dot==='done'?'✓':(i+1))+'</div><div><div style="font-weight:600;font-size:0.88rem">'+s.l+'</div><div style="color:#94a3b8;font-size:0.78rem">'+s.t+'</div></div></div>'});
+    if(cancelled)html+='<div style="margin-top:16px;padding:16px;background:#fef2f2;border-radius:12px;color:#dc2626;font-size:0.88rem;text-align:center">This booking has been cancelled.</div>';
+    html+='<div style="margin-top:16px;display:flex;gap:12px"><a href="https://wa.me/923123140064?text=My+booking+ID+is+'+b.id+'" target="_blank" class="btn-gold" style="font-size:0.82rem;padding:10px 16px;flex:1;text-align:center">💬 WhatsApp</a><a href="tel:+923123140064" class="btn-glass" style="font-size:0.82rem;padding:10px 16px;flex:1;text-align:center;color:#475569;border-color:#e2e8f0">📞 Call Us</a></div></div>';
+    res.innerHTML=html;
+}
+
+// ===== CHAT =====
+const CR={pricing:"💰 **Our Pricing:**\n• Security Guards: Rs. 75,000/mo or Rs. 3,500/day\n• VIP Escorts: Rs. 100,000/mo or Rs. 5,000/day\n• Bouncers: Rs. 85,000/mo or Rs. 4,000/day\n• CCTV: Rs. 15,000/camera\n• Repair: Rs. 3,000/visit\n• Alarm: Rs. 20,000/setup",booking:"📝 **To book:**\n1. Click 'Book Now'\n2. Fill details\n3. Submit — we call in 1 hour!\n📞 Or call: 0312-3140064",cctv:"📹 **CCTV:**\nInstallation: Rs. 15,000/camera\nRepair: Rs. 3,000/visit\nHD & 4K cameras. All brands!",guards:"🛡️ **Guards:**\nVerified & trained\nMonthly: Rs. 75,000 | Daily: Rs. 3,500\n22 Sindh cities!",payment:"💳 **Payment:**\n🟢 EasyPaisa: 0317-2588509\n🏦 Meezan Bank: 00300110847236\n💵 Cash on Delivery available",other:"📞 Call: 0312-3140064\n📧 faiqmirza301@gmail.com\n💬 WhatsApp: +923123140064"};
+
+function toggleChat(){chatOpen=!chatOpen;document.getElementById('chatBox').classList.toggle('show',chatOpen);document.getElementById('chatFab').classList.toggle('hide',chatOpen);if(chatOpen)document.getElementById('chatInput').focus()}
+function chatSel(topic){addChatBubble('user',topic);setTimeout(()=>addChatBubble('bot',CR[topic]||CR.other),500)}
+function addChatBubble(type,text){const d=document.createElement('div');d.className='chat-bubble '+type;d.innerHTML=text.replace(/\n/g,'<br>').replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>');document.getElementById('chatBody').appendChild(d);document.getElementById('chatBody').scrollTop=document.getElementById('chatBody').scrollHeight}
+function sendChat(){const input=document.getElementById('chatInput');const msg=input.value.trim();if(!msg)return;addChatBubble('user',msg);input.value='';setTimeout(()=>{const l=msg.toLowerCase();if(/price|cost|rate|kitna/.test(l))chatSel('pricing');else if(/book|order/.test(l))chatSel('booking');else if(/cctv|camera/.test(l))chatSel('cctv');else if(/guard|bouncer|escort/.test(l))chatSel('guards');else if(/pay|easypaisa|bank|cash/.test(l))chatSel('payment');else chatSel('other')},800)}
+
+// ===== ADMIN =====
+function openAdmin(){document.getElementById('adminPanel').classList.add('show');document.body.style.overflow='hidden';loadAdmin()}
+function closeAdmin(){document.getElementById('adminPanel').classList.remove('show');document.body.style.overflow=''}
+function admTab(tab,el){document.querySelectorAll('.adm-tab').forEach(t=>t.style.display='none');document.getElementById('t-'+tab).style.display='';document.querySelectorAll('.admin-nav-item').forEach(n=>n.classList.remove('active'));if(el)el.classList.add('active');if(tab==='dash'||tab==='book')loadAdmin();if(tab==='cust')loadCustomers();if(tab==='msg')loadMessages();if(tab==='rev')loadRevenue()}
+
+function loadAdmin(){
+    document.getElementById('statBookings').textContent=bookings.length;
+    const uc=new Set(bookings.map(b=>b.phone));document.getElementById('statCustomers').textContent=uc.size;
+    const tr=bookings.filter(b=>b.status==='completed').reduce((s,b)=>{const p=SP[b.service];return s+(p?parseInt(p.mo.replace(/[^0-9]/g,''))*1000:0)},0);
+    document.getElementById('statRevenue').textContent='Rs. '+(tr/100000).toFixed(1)+'M';
+    let h='';bookings.slice(-10).reverse().forEach(b=>{const sc=b.status==='cancelled'?'badge-cancelled':'badge-'+b.status;h+='<tr><td><span style="font-family:monospace;font-size:0.75rem;background:#f1f5f9;padding:4px 8px;border-radius:6px">'+b.id+'</span></td><td style="font-weight:600">'+b.name+'</td><td>'+SP[b.service]?.l+'</td><td>'+b.date+'</td><td>'+b.payment+'</td><td><span class="badge '+sc+'">'+b.status+'</span></td><td><div style="display:flex;gap:4px"><button onclick="updStatus(\''+b.id+'\','+"'confirmed'"+')" style="font-size:0.72rem;background:#dcfce7;color:#065f46;padding:4px 8px;border-radius:6px;border:none;cursor:pointer" title="Confirm">✓</button><button onclick="updStatus(\''+b.id+'\','+"'completed'"+')" style="font-size:0.72rem;background:#dbeafe;color:#1e40af;padding:4px 8px;border-radius:6px;border:none;cursor:pointer" title="Complete">✓✓</button><button onclick="updStatus(\''+b.id+'\','+"'cancelled'"+')" style="font-size:0.72rem;background:#fee2e2;color:#991b1b;padding:4px 8px;border-radius:6px;border:none;cursor:pointer" title="Cancel">✕</button><button onclick="delBook(\''+b.id+'\')" style="font-size:0.72rem;background:#f1f5f9;padding:4px 8px;border-radius:6px;border:none;cursor:pointer" title="Delete">🗑</button></div></td></tr>'});
+    document.getElementById('dashTable').innerHTML=h||'<tr><td colspan="7" style="text-align:center;color:#94a3b8;padding:32px">No bookings yet</td></tr>';
+    loadAllBookings();
+}
+
+function loadAllBookings(){
+    const filter=document.getElementById('filterStatus')?.value||'all';
+    const data=filter==='all'?bookings:bookings.filter(b=>b.status===filter);
+    let h='';data.slice().reverse().forEach(b=>{const sc=b.status==='cancelled'?'badge-cancelled':'badge-'+b.status;h+='<tr><td><span style="font-family:monospace;font-size:0.75rem;background:#f1f5f9;padding:4px 8px;border-radius:6px">'+b.id+'</span></td><td style="font-weight:600">'+b.name+'</td><td>'+b.phone+'</td><td>'+SP[b.service]?.l+'</td><td>'+b.city+'</td><td>'+b.date+'</td><td>'+b.payment+'</td><td><span class="badge '+sc+'">'+b.status+'</span></td><td><div style="display:flex;gap:4px"><button onclick="updStatus(\''+b.id+'\','+"'confirmed'"+')" style="font-size:0.72rem;background:#dcfce7;color:#065f46;padding:4px 8px;border-radius:6px;border:none;cursor:pointer">✓</button><button onclick="updStatus(\''+b.id+'\','+"'completed'"+')" style="font-size:0.72rem;background:#dbeafe;color:#1e40af;padding:4px 8px;border-radius:6px;border:none;cursor:pointer">✓✓</button><button onclick="updStatus(\''+b.id+'\','+"'cancelled'"+')" style="font-size:0.72rem;background:#fee2e2;color:#991b1b;padding:4px 8px;border-radius:6px;border:none;cursor:pointer">✕</button><button onclick="delBook(\''+b.id+'\')" style="font-size:0.72rem;background:#f1f5f9;padding:4px 8px;border-radius:6px;border:none;cursor:pointer">🗑</button></div></td></tr>'});
+    document.getElementById('allBookTable').innerHTML=h||'<tr><td colspan="9" style="text-align:center;color:#94a3b8;padding:32px">No bookings found</td></tr>';
+}
+function filterBookings(){loadAllBookings()}
+function updStatus(id,ns){const b=bookings.find(x=>x.id===id);if(b){b.status=ns;sd('ss_bookings',bookings);loadAdmin();showNotif('Booking '+id+' → '+ns,'success')}}
+function delBook(id){if(!confirm('Delete '+id+'?'))return;bookings=bookings.filter(x=>x.id!==id);sd('ss_bookings',bookings);loadAdmin();showNotif('Booking deleted','info')}
+
+function loadCustomers(){
+    const map={};bookings.forEach(b=>{if(!map[b.phone])map[b.phone]={name:b.name,phone:b.phone,email:b.email,city:b.city,count:0,last:b.createdAt};map[b.phone].count++;if(b.createdAt>map[b.phone].last)map[b.phone].last=b.createdAt});
+    let h='';Object.values(map).forEach(c=>{h+='<tr><td style="font-weight:600">'+(c.name||'N/A')+'</td><td>'+(c.phone||'-')+'</td><td>'+(c.email||'-')+'</td><td>'+(c.city||'-')+'</td><td>'+c.count+'</td><td>'+new Date(c.last).toLocaleDateString()+'</td></tr>'});
+    document.getElementById('custTable').innerHTML=h||'<tr><td colspan="6" style="text-align:center;color:#94a3b8;padding:32px">No customers yet</td></tr>';
+}
+
+function loadMessages(){
+    let h='';contacts.slice().reverse().forEach(c=>{const sc=c.status==='unread'?'badge-pending':'badge-confirmed';h+='<tr><td style="font-weight:600">'+c.name+'</td><td>'+c.email+'</td><td>'+c.phone+'</td><td>'+c.subject+'</td><td>'+c.date+'</td><td><span class="badge '+sc+'">'+c.status+'</span></td></tr>'});
+    document.getElementById('msgTable').innerHTML=h||'<tr><td colspan="6" style="text-align:center;color:#94a3b8;padding:32px">No messages yet</td></tr>';
+}
+
+function loadRevenue(){
+    const comp=bookings.filter(b=>b.status==='completed');const pend=bookings.filter(b=>b.status==='pending');
+    let total=0;comp.forEach(b=>{const p=SP[b.service];const a=p?parseInt(p.mo.replace(/[^0-9]/g,''))*1000:0;total+=a});
+    document.getElementById('revMonth').textContent='Rs. '+(total/1000).toFixed(0)+'K';document.getElementById('revYear').textContent='Rs. '+(total/1000).toFixed(0)+'K';document.getElementById('revPending').textContent='Rs. '+(pend.length*25)+'K';
+    const sr={};comp.forEach(b=>{const l=SP[b.service]?.l||b.service;const a=SP[b.service]?parseInt(SP[b.service].mo.replace(/[^0-9]/g,''))*1000:0;sr[l]=(sr[l]||0)+a});
+    const colors=['#3b82f6','#8b5cf6','#10b981','#f59e0b','#ef4444','#06b6d4'];
+    let h='';Object.entries(sr).sort((a,b)=>b[1]-a[1]).forEach(([l,a],i)=>{const pct=total>0?((a/total)*100).toFixed(0):0;h+='<div><div style="display:flex;justify-content:space-between;font-size:0.88rem;margin-bottom:6px"><span>'+l+'</span><span style="font-weight:700">'+pct+'% (Rs. '+(a/1000).toFixed(0)+'K)</span></div><div style="width:100%;background:#e2e8f0;border-radius:9999px;height:12px"><div style="background:'+colors[i%colors.length]+';height:12px;border-radius:9999px;width:'+pct+'%"></div></div></div>'});
+    document.getElementById('revBars').innerHTML=h||'<p style="text-align:center;color:#94a3b8;padding:20px">No completed bookings yet</p>';
+}
+
+function saveSettings(){showNotif('Settings saved!','success')}
+function exportData(){const d={bookings,contacts,exportedAt:new Date().toISOString()};const b=new Blob([JSON.stringify(d,null,2)],{type:'application/json'});const u=URL.createObjectURL(b);const a=document.createElement('a');a.href=u;a.download='sindh-security-'+new Date().toISOString().split('T')[0]+'.json';a.click();URL.revokeObjectURL(u);showNotif('Data exported!','success')}
+function clearAllData(){bookings=[];contacts=[];localStorage.removeItem('ss_bookings');localStorage.removeItem('ss_contacts');loadAdmin();showNotif('All data cleared','info')}
+
+// ===== ANIMATIONS =====
+const observer=new IntersectionObserver(e=>{e.forEach(en=>{if(en.isIntersecting)en.target.classList.add('vis')})},{threshold:0.1});
+document.querySelectorAll('.fade-up').forEach(el=>observer.observe(el));
+
+// ===== ESCAPE =====
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeBook();if(chatOpen)toggleChat()}});
+
+// ===== INIT =====
+renderCal();renderTimeSlots();
+document.getElementById('calLabel').textContent=MONTHS[calDate.getMonth()]+' '+calDate.getFullYear();
+</script>
+</body>
+</html>
+
